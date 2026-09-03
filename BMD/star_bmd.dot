@@ -1,0 +1,22 @@
+strict digraph {
+7 [label=x2, shape=ellipse];
+6 [label=x1, shape=ellipse];
+5 [label=x0, shape=ellipse];
+4 [label=y2, shape=ellipse];
+3 [label=y1, shape=ellipse];
+2 [label=y0, shape=ellipse];
+0 [label=0, shape=box, style=filled, fillcolor=lightgray];
+1 [label=1, shape=box, style=filled, fillcolor=lightgray];
+7 -> 6 [label="", style=dashed];
+7 -> 1 [label=4, style=solid];
+6 -> 5 [label="", style=dashed];
+6 -> 1 [label=2, style=solid];
+5 -> 4 [label="", style=dashed];
+5 -> 1 [label=1, style=solid];
+4 -> 3 [label="", style=dashed];
+4 -> 1 [label=4, style=solid];
+3 -> 2 [label="", style=dashed];
+3 -> 1 [label=2, style=solid];
+2 -> 0 [label="", style=dashed];
+2 -> 1 [label=1, style=solid];
+}
